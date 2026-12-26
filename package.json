@@ -1,0 +1,20 @@
+{
+  "name": "cwsp-calendar",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "browserslist": [
+    "last 1 chrome version",
+    "last 1 edge version"
+  ],
+  "devDependencies": {
+    "vite": "^8.2.2"
+  }
+}
