@@ -151,6 +151,14 @@ vite.config.ts.timestamp-*
 # Turbo Repo (https://turborepo.dev/)
 .turbo
 
+# Capacitor web dump + Gradle (rebuild on assemble; do not grow .git)
+build/
+platforms/android/.gradle/
+platforms/android/build/
+platforms/android/local.properties
+platforms/android/capacitor-cordova-android-plugins/build/
+platforms/android/src/main/assets/public/
+
 # Nx (https://nx.dev/)
 .nx/cache
 .nx/workspace-data
