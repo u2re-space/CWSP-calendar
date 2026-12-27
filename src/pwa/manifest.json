@@ -1,0 +1,97 @@
+{
+    "id": "../",
+    "name": "CWSP-calendar",
+    "short_name": "Calendar",
+    "description": "CWSP-calendar organizer (u2eo.ru/apps/calendar/)",
+    "start_url": "../",
+    "scope": "../",
+    "display": "standalone",
+    "display_override": [
+        "window-controls-overlay",
+        "standalone"
+    ],
+    "background_color": "#111111",
+    "theme_color": "#151e26",
+    "orientation": "natural",
+    "categories": [
+        "utilities",
+        "productivity"
+    ],
+    "icons": [
+        {
+            "src": "icons/icon.svg",
+            "sizes": "512x512",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        },
+        {
+            "src": "icons/icon.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "icons/maskable.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ],
+    "related_applications": [
+        {
+            "platform": "webapp",
+            "id": "https://u2eo.ru/apps/calendar/",
+            "url": "https://u2eo.ru/apps/calendar/pwa/manifest.json"
+        },
+        {
+            "platform": "webapp",
+            "id": "https://u2eo.ru/apps/",
+            "url": "https://u2eo.ru/apps/pwa/manifest.json"
+        },
+        {
+            "platform": "webapp",
+            "id": "https://u2eo.ru/apps/document/",
+            "url": "https://u2eo.ru/apps/document/pwa/manifest.json"
+        },
+        {
+            "platform": "webapp",
+            "id": "https://u2eo.ru/apps/explorer/",
+            "url": "https://u2eo.ru/apps/explorer/pwa/manifest.json"
+        },
+        {
+            "platform": "webapp",
+            "id": "https://u2eo.ru/apps/process/",
+            "url": "https://u2eo.ru/apps/process/pwa/manifest.json"
+        },
+        {
+            "platform": "webapp",
+            "id": "https://u2eo.ru/apps/transfer/",
+            "url": "https://u2eo.ru/apps/transfer/pwa/manifest.json"
+        },
+        {
+            "platform": "play",
+            "id": "space.u2re.cw"
+        },
+        {
+            "platform": "play",
+            "id": "space.u2re.cwsp"
+        },
+        {
+            "platform": "play",
+            "id": "space.u2re.document"
+        },
+        {
+            "platform": "play",
+            "id": "space.u2re.explorer"
+        },
+        {
+            "platform": "play",
+            "id": "space.u2re.process"
+        },
+        {
+            "platform": "play",
+            "id": "space.u2re.calendar"
+        }
+    ],
+    "prefer_related_applications": false
+}

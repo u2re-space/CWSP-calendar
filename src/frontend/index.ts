@@ -1,7 +1,18 @@
 import "@fest-lib/icon";
 import { bootMinimal } from "boot/BootLoader";
+import { applyCwspSku } from "com/config/ecosystem-skus";
 import { isEnabledView } from "com/routing/core/views";
 import type { ViewId } from "shells/types";
+
+applyCwspSku("calendar");
+try {
+    const root = document.documentElement;
+    root.dataset.cwspSku = "calendar";
+    root.dataset.cwspSurface = "cw-calendar";
+    root.dataset.cwspDefaultView = "calendar";
+} catch {
+    /* non-DOM */
+}
 
 function initialView(): ViewId {
     try {
