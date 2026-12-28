@@ -50,6 +50,7 @@
                 <category android:name="android.intent.category.DEFAULT" />
                 <category android:name="android.intent.category.BROWSABLE" />
                 <data android:scheme="space.u2re.calendar" />
+                <data android:scheme="cwsp-cal" />
             </intent-filter>
         </activity>
 

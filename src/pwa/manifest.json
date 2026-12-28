@@ -37,6 +37,12 @@
             "purpose": "maskable"
         }
     ],
+    "protocol_handlers": [
+        {
+            "protocol": "web+cwspcal",
+            "url": "../?protocol=%s"
+        }
+    ],
     "related_applications": [
         {
             "platform": "webapp",
