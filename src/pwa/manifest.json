@@ -37,6 +37,10 @@
             "purpose": "maskable"
         }
     ],
+    "handle_links": "preferred",
+    "launch_handler": {
+        "client_mode": "navigate-new"
+    },
     "protocol_handlers": [
         {
             "protocol": "web+cwspcal",
